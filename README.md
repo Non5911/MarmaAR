@@ -105,4 +105,7 @@ The four categories from the *Sushruta Samhita*, Sharira Sthana Chapter 6:
 
 ---
 
+## Authors
 
+- Chirag, Praveen, Rishabh, Bhoomi
+  
